@@ -1,0 +1,5 @@
+mary,hoeme,222
+bob,part,111
+alice,./home=1,10000
+alice,./ho,10000
+alice,./hoe,15000

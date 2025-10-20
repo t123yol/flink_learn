@@ -1,0 +1,20 @@
+I,"id","consignee","consignee_tel","final_total_amount","order_status","user_id","delivery_address","order_comment","out_trade_no","trade_body","create_time","operate_time","expire_time","tracking_no","parent_order_id","img_url","province_id","benefit_reduce_amount","original_total_amount","feight_fee"
+D,"id","order_id","sku_id","sku_name","img_url","order_price","sku_num","create_time","source_type","source_id"
+I,"","茅娅琦","13160111050","11151","1002","5288","第7大街第34号楼4单元374门","描述613496","642127373719182","联想(Lenovo)拯救者Y7000 英特尔酷睿i7 2019新款 15.6英寸发烧游戏本笔记本电脑（i7-9750H 8GB 512GB SSD GTX1650 4G 高色域等2件商品","2020/4/26 00:12:05","2020/4/26 00:12:05","2020/4/26 19:10:16",,,"http://img.gmall.com/659576.jpg","6","2260","13398","13"
+D,"8812","3629","4","小米Play 流光渐变AI双摄 4GB+64GB 梦幻蓝 全网通4G 双卡双待 小水滴全面屏拍照游戏智能手机","http://SXlkutIjYpDWWTEpNUiisnlsevOHVElrdngQLgyZ","1442","1","2020-4-26 18:55:01","2403",
+I,"3635","何翠","","1448","1005","1650","第3大街第20号楼9单元568门","描述356548","393347631123893","小米Play 流光渐变AI双摄 4GB+64GB 梦幻蓝 全网通4G 双卡双待 小水滴全面屏拍照游戏智能手机等1件商品","2020/4/26 18:55:16","2020/4/26 19:03:49","2020/4/26 19:10:16",,,"http://img.gmall.com/929137.jpg","10","0","1442","6"
+D,"8813","3630","8","Apple iPhoneXSMax (A2104) 256GB 深空灰色 移动联通电信4G手机 双卡双待","http://RFCTOnWWRtrJdygmPqiUXdBvyhqiTTOnXYagFJDP","8900","1","2020-4-26 18:55:16","2401",
+I,"3636","百里之","13463372101","9312","","3108","第8大街第11号楼5单元666门","描述462576","792655914636636","小米（MI）电视 55英寸曲面4K智能WiFi网络液晶电视机4S L55M5-AQ 小米电视4S 55英寸 曲面等3件商品","2020/4/26 18:55:16","2020/4/26 19:11:37","2020/4/26 19:10:16",,,"http://img.gmall.com/938678.jpg","3","0","9300","12"
+D,"8814","3631","14","Dior迪奥口红唇膏送女友老婆礼物生日礼物 烈艳蓝金999+888两支装礼盒","http://kAXllAQEzJWHwiExxVmyJIABfXyzbKwedeofMqwh","496","3","2020-4-26 18:55:16","2401",
+I,	
+D,"8815","3632","14","Dior迪奥口红唇膏送女友老婆礼物生日礼物 烈艳蓝金999+888两支装礼盒","http://kAXllAQEzJWHwiExxVmyJIABfXyzbKwedeofMqwh","496","2","2020-4-26 18:55:16","2402","56"
+I,		
+D,"8816","3633","14","Dior迪奥口红唇膏送女友老婆礼物生日礼物 烈艳蓝金999+888两支装礼盒","http://kAXllAQEzJWHwiExxVmyJIABfXyzbKwedeofMqwh","496","1","2020-4-26 18:55:16","2401",
+I,
+D,"8817","3634","12","联想(Lenovo)拯救者Y7000 英特尔酷睿i7 2019新款 15.6英寸发烧游戏本笔记本电脑（i7-9750H 8GB 512GB SSD GTX1650 4G 高色域","http://kAXllAQEzJWHwiExxVmyJIABfXyzbKwedeofMqwh","6699","2","2020-4-26 18:55:16","2401",
+I,
+D,"8818","3635","4","小米Play 流光渐变AI双摄 4GB+64GB 梦幻蓝 全网通4G 双卡双待 小水滴全面屏拍照游戏智能手机","http://SXlkutIjYpDWWTEpNUiisnlsevOHVElrdngQLgyZ","1442","1","2020-4-26 18:55:16","2402","33"
+I,
+D,"8819","3636","3","小米（MI）电视 55英寸曲面4K智能WiFi网络液晶电视机4S L55M5-AQ 小米电视4S 55英寸 曲面","http://LzpblavcZQeYEbwbSjsnmsgAjtpudhDradqsRgdZ","3100","3","2020-4-26 18:55:16","2401",
+I,
+D,"8820","3637","15","迪奥（Dior）烈艳蓝金唇膏 口红 3.5g 999号 哑光-经典正红","http://kAXllAQEzJWHwiExxVmyJIABfXyzbKwedeofMqwh","252","2","2020-4-26 18:55:16","2401",

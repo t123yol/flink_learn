@@ -1,0 +1,7 @@
+Event(mary,./cart,1000)
+Event(bob,./home,2000)
+Event(bob,./home,3000)
+Event(ai,./opt,4000)
+Event(mary,./opt,5000)
+Event(mary,./optid=1,6000)
+Event(mary,./uta,3000)
